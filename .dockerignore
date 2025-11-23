@@ -1,0 +1,16 @@
+.git
+.gitignore
+.idea/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/
+demo/
+FirstDraft.ipynb
+*.html
+*.png
+*.jpg
+*.jpeg
+*.JPG

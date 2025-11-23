@@ -1,0 +1,17 @@
+# --- Core model dependencies ---
+torch
+torchvision
+
+# --- ONNX & inference runtime ---
+onnx
+onnxruntime
+
+# --- Web server ---
+flask
+
+# --- Image processing ---
+pillow
+numpy
+
+# --- Utility ---
+typing_extensions
